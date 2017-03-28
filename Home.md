@@ -5,6 +5,8 @@ This is a basic admin panel. It has very simple features. Easy to use. I used **
 # Basic Admin Panel
 
 ## Dashboard
+You can see total numbers of categories, subcategories, and products.
+
 
 ![Basicadmin_Dashboard.png](https://s3.postimg.org/4fn312ahd/Basic_Admin_Dashboard.png)
 
